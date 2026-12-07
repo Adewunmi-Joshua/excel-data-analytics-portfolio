@@ -108,7 +108,8 @@ The idea was to provide useful information that could help the team review the r
 
 After working through the different stages, I was able to transform the original rough sales data into a more organised and professionally presented spreadsheet.
 
-![Final Cleaned Dataset](Screenshots/cleaned-data.png)
+![Final Cleaned Dataset](Screenshots/cleaned-datas.png)
+![Final Cleaned Dataset](Screenshots/cleaned-dataa.png)
 
 ## What I Have Learned So Far
 
