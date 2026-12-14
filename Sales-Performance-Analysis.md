@@ -68,7 +68,7 @@ I also created a chart to help the manager quickly understand which product gene
 
 **Finding:** Laptop generated the highest revenue of ₦3,250,000.
 
-![Product Revenue Analysis](Screenshots/03-product-revenue.png)
+![Product Revenue Analysis](Screenshots/Product-revenue.png)
 
 ## 2. Which Region Performs Best?
 
@@ -84,7 +84,7 @@ I also made sure that the total revenue from all regions matched the total reven
 
 **Finding:** Lagos was the best-performing region based on total revenue.
 
-![Regional Revenue Analysis](Screenshots/04-regional-revenue.png)
+![Regional Revenue Analysis](Screenshots/Region-revenue.png)
 
 ## 3. Which Products Sell the Most Units?
 
@@ -100,7 +100,7 @@ Example:
 
 **Finding:** Keyboard was the product with the highest number of units sold.
 
-![Product Quantity Analysis](Screenshots/05-product-quantity.png)
+![Product Quantity Analysis](Screenshots/Product-revenue.png)
 
 ## 4. How Many Orders Are Paid, Pending or Unpaid?
 
@@ -116,7 +116,7 @@ This information is important because it helps the team understand the payment s
 
 **Finding:** The payment summary showed how many orders were paid, pending and unpaid.
 
-![Payment Status Analysis](Screenshots/06-payment-status.png)
+![Payment Status Analysis](Screenshots/Paid-customer.png)
 
 ## 5. Which Areas Are Underperforming?
 
