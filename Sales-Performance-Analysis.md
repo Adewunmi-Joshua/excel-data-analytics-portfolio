@@ -100,7 +100,7 @@ Example:
 
 **Finding:** Keyboard was the product with the highest number of units sold.
 
-![Product Quantity Analysis](Screenshots/Product-revenue.png)
+![Product Quantity Analysis](Screenshots/under-performing.png)
 
 ## 4. How Many Orders Are Paid, Pending or Unpaid?
 
@@ -132,7 +132,7 @@ Example:
 
 This suggests that management may need to investigate the reasons behind the region's lower sales performance.
 
-![Regional Performance Analysis](Screenshots/07-underperforming-region.png)
+![Regional Performance Analysis](Screenshots/under-performing.png)
 
 ## What Actions Should Management Consider?
 
