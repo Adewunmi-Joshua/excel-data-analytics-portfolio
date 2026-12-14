@@ -40,7 +40,7 @@ The dataset contained the following columns:
 
 ### Original Rough Dataset
 
-![Original Rough Data](Screenshots/01-raw-data.png)
+![Original Rough Data](Screenshots/Rough-data.png)
 
 ### Cleaned and Arranged Dataset
 
