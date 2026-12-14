@@ -44,7 +44,7 @@ The dataset contained the following columns:
 
 ### Cleaned and Arranged Dataset
 
-![Cleaned Dataset](Screenshots/02-cleaned-data.png)
+![Cleaned Dataset](Screenshots/clean-data.png)
 
 ## Approaching the Project
 
